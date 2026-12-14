@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use or adapt this example app, please cite it using these metadata."
+type: software
+title: "church bell change ringing CLI built with Pixeltable"
+abstract: "A change-ringing peal book as a command-line tool: Pixeltable tables for towers, peals and ringers, custom @pxt.uda aggregates for full peals, pace and methods rung, and a schema that evolves with pxt schema diff/update."
+authors:
+  - given-names: "Pierre"
+    family-names: "Brunelle"
+repository-code: "https://github.com/pierrebrunelle/pixeltable-bell-tower-peal-book"
+url: "https://pierrebrunelle.github.io/awesome-pixeltable-apps/"
+license: Apache-2.0
+version: "0.1.0"
+date-released: 2026-12-14
+keywords:
+  - "pixeltable"
+  - "pixeltable-example"
+  - "python"
+  - "cli"
+  - "bell-ringing"
+  - "change-ringing"
+  - "church-bells"
+  - "multimodal"
+  - "ai"
+  - "data-infrastructure"
